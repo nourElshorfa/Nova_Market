@@ -10,7 +10,7 @@ import reviewRouter from "./modules/review/review.routes.js"
 import subCategoryRouter from "./modules/subcategory/subcategory.routes.js"
 import usersRouter from "./modules/user/user.routes.js"
 import wishlistRouter from "./modules/wishlist/wishlist.routes.js"
-
+import orderRouter from "./modules/order/order.routes.js"
 
 
 export const bootstrap = (app)=> {
@@ -26,7 +26,6 @@ export const bootstrap = (app)=> {
     app.use("/api/address" , addressRouter)
     app.use("/api/coupons" , couponRouter)
     app.use("/api/cart" , cartRouter)
- 
-
+    app.use("/api/orders", orderRouter)
 }
 
